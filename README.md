@@ -2,6 +2,8 @@
 
 My work focuses on AI agents, machine learning, deep learning and backend systems.
 
+**1,490+ contributions** on GitHub in 2026.
+
 [Portfolio](https://mohamedachref.hemissi.com) · [LinkedIn](https://www.linkedin.com/in/mohamed-achref-hemissi/)
 
 ### Selected projects
